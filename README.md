@@ -1,5 +1,5 @@
 ## Hi, I'm Chawin
-I do DevSecOps engineering work, based in Bangkok, Thailand.
+I do DevSecOps Engineering. Currently based in Bangkok, Thailand
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/koi-dark.gif">
